@@ -71,7 +71,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${robotoMono.variable}`}>
+    // suppressHydrationWarning: theme-init.js sets data-theme before React hydrates.
+    <html lang="en" className={`${inter.variable} ${robotoMono.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Blocking on purpose: it must run before the first paint. */}
+        {/* eslint-disable-next-line @next/next/no-sync-scripts */}
+        <script src="/theme-init.js" />
+      </head>
       <body>
         <GoogleTagManagerNoscript />
         <AnalyticsScripts />
