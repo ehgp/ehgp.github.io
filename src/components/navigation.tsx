@@ -1,8 +1,9 @@
 'use client';
 
-import { List, ListItemButton, ListItemText, Paper } from '@mui/material';
+import { Box, List, ListItemButton, ListItemText, Paper } from '@mui/material';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import ThemeToggle from '@/components/theme-toggle';
 import { navItems } from '@/data/navigation';
 
 export default function Navigation() {
@@ -10,6 +11,9 @@ export default function Navigation() {
 
   return (
     <Paper component="nav" sx={{ position: { md: 'sticky' }, top: { md: 32 }, p: 2 }}>
+      <Box sx={{ display: 'flex', justifyContent: 'flex-end', mb: 1 }}>
+        <ThemeToggle />
+      </Box>
       <List disablePadding>
         {navItems.map((item) => {
           const active = pathname === item.href;

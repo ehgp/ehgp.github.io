@@ -1,9 +1,28 @@
 :root {
+  color-scheme: light;
+  --bg-body: #faf7fa;
+  --text-primary: #17131a;
+  --text-secondary: #55505a;
+  --accent: #8a3d8a;
+  --paper-shadow: rgba(128, 0, 128, 0.14);
+  /* Social link colours, readable on the card in each theme. */
+  --brand-mono: #17131a;
+  --brand-twitter: #0b6aa8;
+  --brand-linkedin: #0a66c2;
+  --brand-medium-gold: #8a5200;
+}
+
+:root[data-theme='dark'] {
   color-scheme: dark;
   --bg-body: #000000;
   --text-primary: #f5f5f5;
   --text-secondary: #bdbdbd;
   --accent: #d390d3;
+  --paper-shadow: rgba(128, 0, 128, 0.35);
+  --brand-mono: #ffffff;
+  --brand-twitter: #1da1f2;
+  --brand-linkedin: #3b8fe0;
+  --brand-medium-gold: #ffa930;
 }
 
 * {

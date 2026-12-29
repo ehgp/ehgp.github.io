@@ -28,7 +28,7 @@ export default function StatsGrid() {
             component="img"
             src={stat.src}
             alt={stat.title}
-            sx={{ width: "100%", borderRadius: 2, border: "1px solid #333" }}
+            sx={{ width: "100%", borderRadius: 2, border: "1px solid", borderColor: "divider" }}
             loading="lazy"
           />
         ))}
